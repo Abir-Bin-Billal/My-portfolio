@@ -74,7 +74,7 @@ export const skillGroups = [
   {
     title: 'Programming Languages',
     icon: 'code',
-    accent: 'from-brand-400 to-brand-600',
+    accent: 'from-neutral-900 to-neutral-500',
     skills: [
       { name: 'Dart', icon: 'dart' },
       { name: 'Swift', icon: 'swift' },
@@ -86,7 +86,7 @@ export const skillGroups = [
   {
     title: 'Mobile Development',
     icon: 'phone',
-    accent: 'from-violet-glow to-brand-500',
+    accent: 'from-neutral-900 to-neutral-500',
     skills: [
       { name: 'Flutter', icon: 'flutter' },
       { name: 'iOS Development', icon: 'apple' },
@@ -98,7 +98,7 @@ export const skillGroups = [
   {
     title: 'State Management',
     icon: 'layers',
-    accent: 'from-mint to-brand-500',
+    accent: 'from-neutral-900 to-neutral-500',
     skills: [
       { name: 'Bloc', icon: 'bloc' },
       { name: 'Provider', icon: 'provider' },
@@ -109,7 +109,7 @@ export const skillGroups = [
   {
     title: 'Backend & Data',
     icon: 'database',
-    accent: 'from-amber-glow to-brand-500',
+    accent: 'from-neutral-900 to-neutral-500',
     skills: [
       { name: 'REST API', icon: 'api' },
       { name: 'WebSockets', icon: 'socket' },
@@ -123,7 +123,7 @@ export const skillGroups = [
   {
     title: 'UI / UX',
     icon: 'sparkles',
-    accent: 'from-violet-glow to-mint',
+    accent: 'from-neutral-900 to-neutral-500',
     skills: [
       { name: 'Rive Animations', icon: 'rive' },
       { name: 'Responsive Layouts', icon: 'layout' },
@@ -132,7 +132,7 @@ export const skillGroups = [
   {
     title: 'Tools & Technologies',
     icon: 'wrench',
-    accent: 'from-brand-500 to-violet-glow',
+    accent: 'from-neutral-900 to-neutral-500',
     skills: [
       { name: 'Xcode', icon: 'xcode' },
       { name: 'Android Studio', icon: 'android' },
@@ -200,7 +200,7 @@ export const projects = [
     role: 'Flutter Developer',
     platforms: ['Android', 'iOS'],
     icon: 'sparkles',
-    accent: 'from-violet-glow via-brand-400 to-mint',
+    accent: 'from-neutral-900 to-neutral-500',
     cover: '/projects/ritual/cover.webp',
     blurb:
       'A Flutter wellness ritual tracker built around a liquid-glass design language, Clean Architecture, and BLoC/Cubit state management.',
@@ -259,7 +259,7 @@ export const projects = [
     role: 'Flutter Developer',
     platforms: ['Android', 'iOS'],
     icon: 'database',
-    accent: 'from-mint via-brand-400 to-brand-600',
+    accent: 'from-neutral-900 to-neutral-500',
     cover: '/projects/tally/cover.webp',
     blurb:
       'A production-grade Flutter ledger & inventory app for small merchants — customers, suppliers, stock, cashbox and PDF reports, all offline-first with bi-directional sync.',
@@ -330,7 +330,7 @@ export const projects = [
     role: 'iOS Developer',
     platforms: ['iOS'],
     icon: 'apple',
-    accent: 'from-brand-400 via-brand-500 to-violet-glow',
+    accent: 'from-neutral-900 to-neutral-500',
     cover: '/projects/moneycontrol-ios/cover.webp',
     blurb:
       'A native iOS personal finance application featuring an interactive dashboard, income and expense tracking, and budget management.',
@@ -360,7 +360,7 @@ export const projects = [
     role: 'Flutter Developer',
     platforms: ['Android', 'iOS'],
     icon: 'heart',
-    accent: 'from-amber-glow via-brand-400 to-violet-glow',
+    accent: 'from-neutral-900 to-neutral-500',
     blurb:
       'A cross-platform blood donation app enabling real-time requests, donor registration, emergency alerts, and admin management.',
     description:

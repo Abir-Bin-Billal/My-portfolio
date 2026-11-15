@@ -8,6 +8,7 @@ const sectionIds = navLinks.map((link) => link.id)
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
+  const [hovered, setHovered] = useState(null)
   const [open, setOpen] = useState(false)
   const active = useActiveSection(sectionIds)
   const scrollTo = useSmoothScroll()
@@ -32,12 +33,16 @@ export default function Navbar() {
       <motion.header
         initial={{ y: -80, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: 0.1 }}
-        className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
-          scrolled ? 'border-b border-white/[0.07] bg-ink-950/70 backdrop-blur-xl' : 'border-b border-transparent'
-        }`}
+        transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+        className="fixed inset-x-0 top-0 z-50 px-3 sm:px-6"
       >
-        <nav className="container-x flex h-16 items-center justify-between gap-4 sm:h-[72px]">
+        <nav
+          className={`mx-auto flex items-center justify-between gap-4 border transition-all duration-500 ease-out ${
+            scrolled
+              ? 'mt-3 h-14 max-w-5xl rounded-full border-white/10 bg-ink-950/80 px-3 shadow-[0_8px_30px_-12px_rgba(0,0,0,0.25)] backdrop-blur-xl sm:px-4'
+              : 'mt-0 h-16 max-w-6xl rounded-none border-transparent bg-transparent px-2 sm:h-[72px] sm:px-8'
+          }`}
+        >
           <button
             type="button"
             onClick={() => go('home')}
@@ -47,15 +52,12 @@ export default function Navbar() {
             <span className="relative flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] font-display text-[13px] font-bold text-gradient transition-transform duration-300 group-hover:scale-105">
               AB
             </span>
-            <span className="hidden flex-col leading-tight sm:flex">
+            <span className="hidden sm:flex">
               <span className="text-[13px] font-semibold tracking-tight text-white">{profile.name}</span>
-              <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-slate-500">
-                {profile.role}
-              </span>
             </span>
           </button>
 
-          <div className="hidden items-center gap-1 rounded-full border border-white/10 bg-white/[0.035] p-1.5 backdrop-blur-xl lg:flex">
+          <div className="hidden items-center gap-1 rounded-full p-1 lg:flex" onMouseLeave={() => setHovered(null)}>
             {navLinks.map((link) => {
               const isActive = active === link.id
               return (
@@ -63,6 +65,8 @@ export default function Navbar() {
                   key={link.id}
                   type="button"
                   onClick={() => go(link.id)}
+                  onMouseEnter={() => setHovered(link.id)}
+                  onMouseLeave={() => setHovered(null)}
                   className={`relative rounded-full px-3.5 py-1.5 text-[13px] font-medium transition-colors duration-300 ${
                     isActive ? 'text-white' : 'text-slate-400 hover:text-slate-100'
                   }`}
@@ -72,6 +76,13 @@ export default function Navbar() {
                       layoutId="nav-pill"
                       className="absolute inset-0 rounded-full border border-brand-400/30 bg-brand-400/12"
                       transition={{ type: 'spring', stiffness: 380, damping: 32 }}
+                    />
+                  )}
+                  {hovered === link.id && !isActive && (
+                    <motion.span
+                      layoutId="nav-hover"
+                      className="absolute inset-0 rounded-full bg-white/[0.06]"
+                      transition={{ type: 'spring', stiffness: 500, damping: 36 }}
                     />
                   )}
                   <span className="relative z-10">{link.label}</span>
@@ -84,14 +95,14 @@ export default function Navbar() {
             <a
               href={profile.resume}
               download={profile.resumeFileName}
-              className="hidden items-center gap-2 rounded-full border border-white/12 bg-white/[0.03] px-4 py-2 text-[13px] font-medium text-slate-200 transition-all duration-300 hover:border-brand-400/50 hover:bg-brand-400/10 hover:text-white sm:inline-flex"
+              className="hidden shrink-0 items-center gap-2 whitespace-nowrap rounded-full border border-white/12 bg-white/[0.03] px-4 py-2 text-[13px] font-medium text-slate-200 transition-all duration-300 hover:border-brand-400/50 hover:bg-brand-400/10 hover:text-white sm:inline-flex"
             >
               <FiDownload className="h-3.5 w-3.5" />
               Resume
             </a>
             <a
               href={`mailto:${profile.email}`}
-              className="hidden items-center gap-1.5 rounded-full bg-gradient-to-r from-brand-500 to-violet-glow px-4 py-2 text-[13px] font-semibold text-white shadow-glow transition-shadow duration-300 hover:shadow-glow-violet md:inline-flex"
+              className="hidden shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-brand-400 hover:bg-brand-300 px-4 py-2 text-[13px] font-semibold text-ink-950 shadow-glow transition-shadow duration-300 hover:shadow-glow-violet md:inline-flex"
             >
               Hire me
               <FiArrowUpRight className="h-3.5 w-3.5" />

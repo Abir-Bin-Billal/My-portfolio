@@ -4,14 +4,14 @@
 
 @layer base {
   :root {
-    color-scheme: dark;
+    color-scheme: light;
     --brand: 56 189 248;
     --violet: 124 92 255;
   }
 
   * {
     scrollbar-width: thin;
-    scrollbar-color: rgba(56, 189, 248, 0.45) transparent;
+    scrollbar-color: #cbd5e1 transparent;
   }
 
   html {
@@ -25,8 +25,8 @@
   }
 
   ::selection {
-    background: rgba(56, 189, 248, 0.28);
-    color: #eaf6ff;
+    background: #171717;
+    color: #fafafa;
   }
 
   ::-webkit-scrollbar {
@@ -35,21 +35,21 @@
   }
 
   ::-webkit-scrollbar-track {
-    background: #04060d;
+    background: #fafafa;
   }
 
   ::-webkit-scrollbar-thumb {
-    background: linear-gradient(180deg, rgba(56, 189, 248, 0.7), rgba(124, 92, 255, 0.7));
+    background: #cbd5e1;
     border-radius: 999px;
-    border: 2px solid #04060d;
+    border: 2px solid #fafafa;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: linear-gradient(180deg, rgba(56, 189, 248, 1), rgba(124, 92, 255, 1));
+    background: #94a3b8;
   }
 
   :focus-visible {
-    outline: 2px solid rgba(56, 189, 248, 0.85);
+    outline: 2px solid #171717;
     outline-offset: 3px;
     border-radius: 6px;
   }
@@ -74,39 +74,39 @@
   }
 
   .glass {
-    @apply border border-white/10 bg-white/[0.035] backdrop-blur-xl;
+    @apply border border-white/10 bg-ink-800;
   }
 
   .glass-card {
-    @apply glass rounded-2xl shadow-card;
+    @apply glass rounded-[14px] transition-colors duration-300 hover:border-white/25;
   }
 
   .text-gradient {
-    @apply bg-gradient-to-r from-brand-300 via-brand-200 to-violet-glow bg-clip-text text-transparent;
+    @apply text-brand-300;
   }
 
   .text-gradient-warm {
-    @apply bg-gradient-to-r from-mint via-brand-300 to-violet-glow bg-clip-text text-transparent;
+    @apply text-brand-300;
   }
 
   .eyebrow {
-    @apply inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.22em] text-brand-200/90;
+    @apply inline-flex items-center gap-2 rounded-full border border-white/10 px-3 py-1 text-xs text-slate-300;
   }
 
   .btn {
-    @apply relative inline-flex select-none items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-300 will-change-transform;
+    @apply relative inline-flex select-none items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-sm font-medium transition-all duration-300 will-change-transform;
   }
 
   .btn-primary {
-    @apply btn bg-gradient-to-r from-brand-500 to-violet-glow text-white shadow-glow hover:shadow-glow-violet;
+    @apply btn bg-brand-400 text-ink-950 hover:-translate-y-0.5 hover:bg-brand-300;
   }
 
   .btn-ghost {
-    @apply btn border border-white/15 bg-white/[0.03] text-slate-200 hover:border-brand-400/50 hover:bg-brand-400/10 hover:text-white;
+    @apply btn border border-white/15 text-slate-200 hover:-translate-y-0.5 hover:border-white/30 hover:text-white;
   }
 
   .card-hover {
-    @apply transition-all duration-500 hover:-translate-y-1.5 hover:border-brand-400/40 hover:shadow-glow;
+    @apply transition-transform duration-300 hover:-translate-y-1;
   }
 
   .link-underline {
@@ -132,7 +132,7 @@
     inset: 0;
     border-radius: inherit;
     padding: 1px;
-    background: linear-gradient(135deg, rgba(56, 189, 248, 0.75), rgba(124, 92, 255, 0.45), transparent 70%);
+    background: linear-gradient(135deg, rgba(23, 23, 23, 0.5), rgba(23, 23, 23, 0.15), transparent 70%);
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;

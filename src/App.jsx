@@ -2,7 +2,6 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { useEffect, useState } from 'react'
 import { profile } from './data/portfolio'
 import AuroraBackground from './components/ui/AuroraBackground'
-import CursorGlow from './components/ui/CursorGlow'
 import Preloader from './components/ui/Preloader'
 import ScrollProgress from './components/ui/ScrollProgress'
 import SocialRail from './components/ui/SocialRail'
@@ -33,22 +32,25 @@ export default function App() {
       <AnimatePresence>{loading && <Preloader onDone={() => setLoading(false)} />}</AnimatePresence>
 
       <AuroraBackground />
-      <CursorGlow />
-      <ScrollProgress />
-      <SocialRail />
-      <Navbar />
+      {!loading && (
+        <>
+          <ScrollProgress />
+          <SocialRail />
+          <Navbar />
 
-      <main>
-        <Hero />
-        <About />
-        <Skills />
-        <Experience />
-        <Projects />
-        <Services />
-        <Contact />
-      </main>
+          <main>
+            <Hero />
+            <About />
+            <Skills />
+            <Experience />
+            <Projects />
+            <Services />
+            <Contact />
+          </main>
 
-      <Footer />
+          <Footer />
+        </>
+      )}
 
       <AnimatePresence>
         {progress > 0.12 && (

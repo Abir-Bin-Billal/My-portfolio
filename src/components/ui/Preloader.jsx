@@ -27,7 +27,7 @@ export default function Preloader({ onDone }) {
       exit={{ opacity: 0, filter: 'blur(12px)' }}
       transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
     >
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(56,189,248,0.13),transparent_60%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.04),transparent_60%)]" />
 
       <motion.div
         initial={{ opacity: 0, y: 16 }}
@@ -51,7 +51,7 @@ export default function Preloader({ onDone }) {
 
         <div className="mt-2 h-[3px] w-56 overflow-hidden rounded-full bg-white/10">
           <motion.div
-            className="h-full rounded-full bg-gradient-to-r from-brand-400 to-violet-glow"
+            className="h-full rounded-full bg-brand-400"
             style={{ width: `${progress}%` }}
           />
         </div>
