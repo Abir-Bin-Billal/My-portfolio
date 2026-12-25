@@ -74,7 +74,7 @@ export const skillGroups = [
   {
     title: 'Programming Languages',
     icon: 'code',
-    accent: 'from-neutral-900 to-neutral-500',
+    accent: 'from-brand-400 to-slate-500',
     skills: [
       { name: 'Dart', icon: 'dart' },
       { name: 'Swift', icon: 'swift' },
@@ -86,7 +86,7 @@ export const skillGroups = [
   {
     title: 'Mobile Development',
     icon: 'phone',
-    accent: 'from-neutral-900 to-neutral-500',
+    accent: 'from-brand-400 to-slate-500',
     skills: [
       { name: 'Flutter', icon: 'flutter' },
       { name: 'iOS Development', icon: 'apple' },
@@ -98,7 +98,7 @@ export const skillGroups = [
   {
     title: 'State Management',
     icon: 'layers',
-    accent: 'from-neutral-900 to-neutral-500',
+    accent: 'from-brand-400 to-slate-500',
     skills: [
       { name: 'Bloc', icon: 'bloc' },
       { name: 'Provider', icon: 'provider' },
@@ -109,7 +109,7 @@ export const skillGroups = [
   {
     title: 'Backend & Data',
     icon: 'database',
-    accent: 'from-neutral-900 to-neutral-500',
+    accent: 'from-brand-400 to-slate-500',
     skills: [
       { name: 'REST API', icon: 'api' },
       { name: 'WebSockets', icon: 'socket' },
@@ -123,7 +123,7 @@ export const skillGroups = [
   {
     title: 'UI / UX',
     icon: 'sparkles',
-    accent: 'from-neutral-900 to-neutral-500',
+    accent: 'from-brand-400 to-slate-500',
     skills: [
       { name: 'Rive Animations', icon: 'rive' },
       { name: 'Responsive Layouts', icon: 'layout' },
@@ -132,7 +132,7 @@ export const skillGroups = [
   {
     title: 'Tools & Technologies',
     icon: 'wrench',
-    accent: 'from-neutral-900 to-neutral-500',
+    accent: 'from-brand-400 to-slate-500',
     skills: [
       { name: 'Xcode', icon: 'xcode' },
       { name: 'Android Studio', icon: 'android' },
@@ -180,6 +180,22 @@ export const experience = [
     ],
     stack: ['Flutter', 'Dart', 'Bloc', 'Provider', 'Swift', 'SwiftUI'],
   },
+  {
+    role: 'Mobile App Developer',
+    type: 'GamesClub App',
+    company: 'Sweez',
+    period: 'Oct 2026 — Present',
+    current: true,
+    summary:
+      'Working on GamesClub, a mobile gaming platform with sponsored tournaments and a coin marketplace for buying and selling coins. I built Fair-Play Guard, the on-device anti-cheat system that catches cheaters and gets them banned before they enter paid matches.',
+    highlights: [
+      'Designed and built Fair-Play Guard in Flutter and Kotlin: it scans for proxy/VPN tunnels, cheat apps, root, emulators, hooking frameworks, memory editors and app tampering before a player joins a match.',
+      'Created a configurable weighted scoring engine with capped signal groups, risk levels and a trusted-VPN allowlist, so honest players are not penalised. The report goes to the backend with each join request to flag or ban cheaters.',
+      'Shipped two Android build flavors (direct download and Google Play) to meet Play package-visibility policy, and made the scan fail-open so errors never block legitimate players.',
+      'Cut the device scan from about 25 s to under 3 s with parallel scanning and per-app time budgets, and fixed false positives and detection gaps by testing on rooted and non-rooted emulators.',
+    ],
+    stack: ['Flutter', 'Dart', 'GetX', 'Kotlin', 'MethodChannel', 'REST APIs'],
+  },
 ]
 
 export const education = [
@@ -200,7 +216,7 @@ export const projects = [
     role: 'Flutter Developer',
     platforms: ['Android', 'iOS'],
     icon: 'sparkles',
-    accent: 'from-neutral-900 to-neutral-500',
+    accent: 'from-brand-400 to-slate-500',
     cover: '/projects/ritual/cover.webp',
     blurb:
       'A Flutter wellness ritual tracker built around a liquid-glass design language, Clean Architecture, and BLoC/Cubit state management.',
@@ -259,7 +275,7 @@ export const projects = [
     role: 'Flutter Developer',
     platforms: ['Android', 'iOS'],
     icon: 'database',
-    accent: 'from-neutral-900 to-neutral-500',
+    accent: 'from-brand-400 to-slate-500',
     cover: '/projects/tally/cover.webp',
     blurb:
       'A production-grade Flutter ledger & inventory app for small merchants — customers, suppliers, stock, cashbox and PDF reports, all offline-first with bi-directional sync.',
@@ -330,7 +346,7 @@ export const projects = [
     role: 'iOS Developer',
     platforms: ['iOS'],
     icon: 'apple',
-    accent: 'from-neutral-900 to-neutral-500',
+    accent: 'from-brand-400 to-slate-500',
     cover: '/projects/moneycontrol-ios/cover.webp',
     blurb:
       'A native iOS personal finance application featuring an interactive dashboard, income and expense tracking, and budget management.',
@@ -360,7 +376,7 @@ export const projects = [
     role: 'Flutter Developer',
     platforms: ['Android', 'iOS'],
     icon: 'heart',
-    accent: 'from-neutral-900 to-neutral-500',
+    accent: 'from-brand-400 to-slate-500',
     blurb:
       'A cross-platform blood donation app enabling real-time requests, donor registration, emergency alerts, and admin management.',
     description:

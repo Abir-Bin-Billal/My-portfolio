@@ -11,7 +11,7 @@ export default function TiltCard({ children, className, intensity = 9, glare = t
   const rotateY = useSpring(useMotionValue(0), { stiffness: 200, damping: 20 })
   const gx = useMotionValue(50)
   const gy = useMotionValue(50)
-  const glareBackground = useMotionTemplate`radial-gradient(circle at ${gx}% ${gy}%, rgba(255,255,255,0.14), transparent 55%)`
+  const glareBackground = useMotionTemplate`radial-gradient(circle at ${gx}% ${gy}%, rgb(var(--c-white) / 0.1), transparent 55%)`
 
   const handleMove = (event) => {
     if (!fine || !ref.current) return

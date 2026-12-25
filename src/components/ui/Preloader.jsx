@@ -27,7 +27,7 @@ export default function Preloader({ onDone }) {
       exit={{ opacity: 0, filter: 'blur(12px)' }}
       transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
     >
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.04),transparent_60%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgb(var(--c-white)/0.05),transparent_60%)]" />
 
       <motion.div
         initial={{ opacity: 0, y: 16 }}

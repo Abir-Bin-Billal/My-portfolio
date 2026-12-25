@@ -5,13 +5,59 @@
 @layer base {
   :root {
     color-scheme: light;
-    --brand: 56 189 248;
-    --violet: 124 92 255;
+    --c-white: 23 23 23;
+    --c-slate-100: 38 38 38;
+    --c-slate-200: 64 64 64;
+    --c-slate-300: 82 82 82;
+    --c-slate-400: 115 115 115;
+    --c-slate-500: 115 115 115;
+    --c-slate-600: 163 163 163;
+    --c-slate-700: 212 212 212;
+    --c-ink-950: 250 250 250;
+    --c-ink-900: 245 245 245;
+    --c-ink-800: 255 255 255;
+    --c-ink-700: 229 229 229;
+    --c-ink-600: 212 212 212;
+    --c-brand-50: 250 250 250;
+    --c-brand-100: 245 245 245;
+    --c-brand-200: 64 64 64;
+    --c-brand-300: 38 38 38;
+    --c-brand-400: 23 23 23;
+    --c-brand-600: 10 10 10;
+    --scroll-thumb: 203 213 225;
+    --scroll-thumb-hover: 148 163 184;
+    --scroll-track: 250 250 250;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --c-white: 250 250 250;
+    --c-slate-100: 229 229 229;
+    --c-slate-200: 212 212 212;
+    --c-slate-300: 176 176 176;
+    --c-slate-400: 138 138 138;
+    --c-slate-500: 138 138 138;
+    --c-slate-600: 99 99 99;
+    --c-slate-700: 64 64 64;
+    --c-ink-950: 10 10 10;
+    --c-ink-900: 17 17 17;
+    --c-ink-800: 23 23 23;
+    --c-ink-700: 38 38 38;
+    --c-ink-600: 64 64 64;
+    --c-brand-50: 10 10 10;
+    --c-brand-100: 23 23 23;
+    --c-brand-200: 212 212 212;
+    --c-brand-300: 229 229 229;
+    --c-brand-400: 250 250 250;
+    --c-brand-600: 255 255 255;
+    --scroll-thumb: 64 64 64;
+    --scroll-thumb-hover: 115 115 115;
+    --scroll-track: 10 10 10;
   }
 
   * {
     scrollbar-width: thin;
-    scrollbar-color: #cbd5e1 transparent;
+    scrollbar-color: rgb(var(--scroll-thumb)) transparent;
   }
 
   html {
@@ -20,13 +66,14 @@
   }
 
   body {
+    transition: background-color 0.3s ease, color 0.3s ease;
     @apply bg-ink-950 font-sans text-slate-300 antialiased;
     overflow-x: hidden;
   }
 
   ::selection {
-    background: #171717;
-    color: #fafafa;
+    background: rgb(var(--c-brand-400));
+    color: rgb(var(--c-ink-950));
   }
 
   ::-webkit-scrollbar {
@@ -35,21 +82,21 @@
   }
 
   ::-webkit-scrollbar-track {
-    background: #fafafa;
+    background: rgb(var(--scroll-track));
   }
 
   ::-webkit-scrollbar-thumb {
-    background: #cbd5e1;
+    background: rgb(var(--scroll-thumb));
     border-radius: 999px;
-    border: 2px solid #fafafa;
+    border: 2px solid rgb(var(--scroll-track));
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: #94a3b8;
+    background: rgb(var(--scroll-thumb-hover));
   }
 
   :focus-visible {
-    outline: 2px solid #171717;
+    outline: 2px solid rgb(var(--c-brand-400));
     outline-offset: 3px;
     border-radius: 6px;
   }
@@ -132,7 +179,7 @@
     inset: 0;
     border-radius: inherit;
     padding: 1px;
-    background: linear-gradient(135deg, rgba(23, 23, 23, 0.5), rgba(23, 23, 23, 0.15), transparent 70%);
+    background: linear-gradient(135deg, rgb(var(--c-brand-400) / 0.5), rgb(var(--c-brand-400) / 0.15), transparent 70%);
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;

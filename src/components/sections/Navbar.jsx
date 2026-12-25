@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { AnimatePresence, motion, useScroll, useMotionValueEvent } from 'framer-motion'
 import { navLinks, profile } from '../../data/portfolio'
 import { useActiveSection, useSmoothScroll } from '../../hooks/usePortfolio'
+import ThemeToggle from '../ui/ThemeToggle'
 import { FiArrowUpRight, FiDownload, FiMenu, FiX } from '../Icons'
 
 const sectionIds = navLinks.map((link) => link.id)
@@ -92,6 +93,7 @@ export default function Navbar() {
           </div>
 
           <div className="flex items-center gap-2">
+            <ThemeToggle />
             <a
               href={profile.resume}
               download={profile.resumeFileName}
