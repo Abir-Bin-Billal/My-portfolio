@@ -30,7 +30,8 @@ export const profile = {
       icon: 'linkedin',
       handle: 'abir-bin-billal',
     },
-    { label: 'Instagram', href: 'https://www.instagram.com/litti_spy/', icon: 'instagram', handle: '@litti_spy' },
+    { label: 'Instagram', href: 'https://www.instagram.com/abir__t_/', icon: 'instagram', handle: '@abir__t_' },
+    { label: 'Facebook', href: 'https://www.facebook.com/aabir.bin.billal', icon: 'facebook', handle: 'aabir.bin.billal' },
     { label: 'WhatsApp', href: 'https://wa.me/qr/6446BKGA2JWJB1', icon: 'whatsapp', handle: 'Chat with me' },
     { label: 'Email', href: 'mailto:abir41300@gmail.com', icon: 'mail', handle: 'abir41300@gmail.com' },
     {
