@@ -6,18 +6,19 @@ export const profile = {
   focus: 'Flutter, Dart & Native iOS (Swift/SwiftUI)',
   location: 'Dhaka, Bangladesh',
   availability: 'Available for hire',
-  experienceYears: '3+',
+  experienceYears: '3.5+',
   projectsBuilt: '5+',
   portfolio: 'http://abir.pro.bd',
   resume: '/Abir_Bin_Billal_resume.pdf',
   resumeFileName: 'Abir_Bin_Billal_resume.pdf',
   tagline:
-    'I create beautiful, functional, and user-centered digital experiences. With 3+ years of experience in mobile app development, I bring ideas to life through clean code and thoughtful design.',
+    'I create beautiful, functional, and user-centered digital experiences. With 3.5+ years of experience in mobile app development, I bring ideas to life through clean code and thoughtful design. Now I am adding Linux, networking, and security to that foundation.',
   shortBio:
     'A passionate and self-driven mobile app developer with a strong focus on building clean, responsive, and user-friendly applications.',
   bio: [
     'A passionate and self-driven mobile app developer with a strong focus on building clean, responsive, and user-friendly applications. I work with Flutter and Dart for cross-platform apps and with Swift and SwiftUI for native iOS development. I started my journey into development out of curiosity, and over time it grew into a full-blown passion.',
     "From designing sleek UI/UX experiences to integrating complex APIs, I enjoy every step of the process. I've worked on e-commerce apps, chat applications, live streaming features, and personal finance apps, always striving for clean architecture, performance, scalability, and a great user experience. I also keep learning modern mobile development technologies, including agentic AI tooling and MCPs.",
+    'Lately I have been moving toward security. I have built an on-device anti-cheat system for a mobile gaming app, and I am now expanding into IT support and infrastructure, with hands-on Linux server administration and networking fundamentals: TCP/IP, subnetting, DNS, and SSL/TLS.',
   ],
   email: 'abir41300@gmail.com',
   phone: '+880-1764-166240',
@@ -53,25 +54,42 @@ export const navLinks = [
   { id: 'about', label: 'About', index: '02' },
   { id: 'skills', label: 'Skills', index: '03' },
   { id: 'work', label: 'Work', index: '04' },
-  { id: 'projects', label: 'Projects', index: '05' },
-  { id: 'services', label: 'Services', index: '06' },
+  { id: 'security', label: 'Security', index: '05' },
+  { id: 'projects', label: 'Projects', index: '06' },
   { id: 'contact', label: 'Contact', index: '07' },
 ]
 
 export const heroRoles = [
   'Mobile App Developer',
+  'Now Focusing on Security',
   'Native iOS Developer',
   'Masterizing SwiftUI',
   'Cross-Platform Problem Solver',
 ]
 
 export const stats = [
-  { value: '3+', label: 'Years of experience' },
+  { value: '3.5+', label: 'Years of experience' },
   { value: '5+', label: 'Projects shipped' },
   { value: '2', label: 'Platforms mastered' },
 ]
 
 export const skillGroups = [
+  {
+    title: 'Systems & Networking',
+    icon: 'server',
+    accent: 'from-brand-400 to-slate-500',
+    skills: [
+      { name: 'Linux (Ubuntu)', icon: 'linux' },
+      { name: 'Bash', icon: 'bash' },
+      { name: 'SSH', icon: 'key' },
+      { name: 'systemd', icon: 'server' },
+      { name: 'TCP/IP & OSI', icon: 'layers' },
+      { name: 'Subnetting', icon: 'network' },
+      { name: 'DNS', icon: 'globe' },
+      { name: 'DHCP', icon: 'network' },
+      { name: 'SSL/TLS', icon: 'lock' },
+    ],
+  },
   {
     title: 'Programming Languages',
     icon: 'code',
@@ -148,6 +166,68 @@ export const skillGroups = [
   },
 ]
 
+export const securityPath = [
+  {
+    label: 'Foundation',
+    title: 'Mobile app development',
+    text: 'Production Flutter and native iOS apps, with the APIs, sync and storage behind them.',
+  },
+  {
+    label: 'First security work',
+    title: 'Fair-Play Guard',
+    text: 'On-device anti-cheat that detects proxies, root, hooking frameworks and app tampering before a match.',
+  },
+  {
+    label: 'Learning now',
+    title: 'Linux and networking',
+    text: 'Server administration and networking fundamentals, the groundwork for IT support.',
+  },
+  {
+    label: 'Where I am heading',
+    title: 'Security',
+    text: 'Bringing the app, network and server sides together to protect what I build.',
+    upcoming: true,
+  },
+]
+
+export const requestPath = [
+  {
+    title: 'The app',
+    layer: 'Device',
+    icon: 'phone',
+    text: 'Before trusting a request, check the device that sends it. This is what I built in Fair-Play Guard.',
+    topics: ['Root detection', 'Proxy/VPN detection', 'Tamper checks'],
+  },
+  {
+    title: 'DNS lookup',
+    layer: 'Application layer',
+    icon: 'globe',
+    text: 'The domain name is resolved to an address. I work with the common record types and trace lookups that fail.',
+    topics: ['A', 'AAAA', 'CNAME', 'MX', 'TXT', 'dig', 'nslookup'],
+  },
+  {
+    title: 'TCP/IP connection',
+    layer: 'Transport and network layers',
+    icon: 'network',
+    text: 'Packets are routed to the right network, host and port. I use the OSI model to narrow down where a fault is.',
+    topics: ['IPv4', 'Subnetting', 'CIDR', 'Ports', 'DHCP', 'ping', 'traceroute'],
+  },
+  {
+    title: 'TLS handshake',
+    layer: 'Encryption',
+    icon: 'lock',
+    text: 'The certificate proves the server is who it claims to be, then the traffic is encrypted.',
+    topics: ['SSL/TLS certificates', 'HTTPS'],
+  },
+  {
+    title: 'Linux server',
+    layer: 'Host',
+    icon: 'server',
+    text: 'The request arrives. I manage users, groups, permissions, packages and services, and read logs when something breaks.',
+    topics: ['Ubuntu', 'Bash', 'SSH', 'systemd', 'File permissions'],
+  },
+]
+
 export const marqueeTech = [
   { name: 'Flutter', icon: 'flutter' },
   { name: 'Dart', icon: 'dart' },
@@ -163,6 +243,8 @@ export const marqueeTech = [
   { name: 'Git', icon: 'git' },
   { name: 'Docker', icon: 'docker' },
   { name: 'Postman', icon: 'postman' },
+  { name: 'Linux', icon: 'linux' },
+  { name: 'Bash', icon: 'bash' },
 ]
 
 export const experience = [
@@ -398,48 +480,4 @@ export const projects = [
     links: {},
     featured: true,
   },
-]
-
-export const services = [
-  {
-    title: 'Flutter App Development',
-    icon: 'flutter',
-    description:
-      'Modern, responsive, high-performance mobile apps with Flutter and Dart, from concept to deployment on Android, iOS, and Web.',
-    points: ['Concept to deployment', 'Android · iOS · Web', '60fps UI performance'],
-  },
-  {
-    title: 'Native iOS Development',
-    icon: 'apple',
-    description: 'Platform-specific iOS apps and features built with Swift and SwiftUI.',
-    points: ['Swift & SwiftUI', 'Platform-specific features', 'Human Interface Guidelines'],
-  },
-  {
-    title: 'UI/UX Implementation',
-    icon: 'sparkles',
-    description:
-      'Sleek, user-friendly interfaces with smooth animations, Rive integrations, and pixel-perfect responsive layouts.',
-    points: ['Smooth motion design', 'Rive integrations', 'Pixel-perfect responsive layouts'],
-  },
-  {
-    title: 'API Integration & State Management',
-    icon: 'plug',
-    description:
-      'REST API handling, Bloc, GetX, Riverpod, and real-time WebSocket integrations for scalability and clean architecture.',
-    points: ['REST & WebSockets', 'Bloc · GetX · Riverpod', 'Scalable data flow'],
-  },
-  {
-    title: 'App Architecture & Performance',
-    icon: 'layers',
-    description:
-      'Maintainable, modular app structures focused on performance, reusability, and smooth data flow for production-grade apps.',
-    points: ['Clean architecture', 'Modular & reusable', 'Production-grade reliability'],
-  },
-]
-
-export const devProcess = [
-  { step: '01', title: 'Discover', text: 'Understand the product, users, and constraints before a single line of code.' },
-  { step: '02', title: 'Architect', text: 'Design a modular, testable structure that scales with the product.' },
-  { step: '03', title: 'Build', text: 'Ship clean, performant Flutter and Swift code with polished UI.' },
-  { step: '04', title: 'Refine', text: 'Review, profile, and optimize until the experience feels effortless.' },
 ]

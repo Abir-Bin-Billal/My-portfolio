@@ -1,9 +1,8 @@
 import { motion } from 'framer-motion'
-import { devProcess, education, experience } from '../../data/portfolio'
-import { FiAward, FiBriefcase, FiCheckCircle } from '../Icons'
-import Reveal, { RevealStagger, staggerItem } from '../ui/Reveal'
+import { education, experience } from '../../data/portfolio'
+import { FiAward, FiCheckCircle } from '../Icons'
+import Reveal from '../ui/Reveal'
 import SectionHeading from '../ui/SectionHeading'
-import TiltCard from '../ui/TiltCard'
 
 export default function Experience() {
   return (
@@ -116,31 +115,6 @@ export default function Experience() {
               </div>
             </Reveal>
           ))}
-        </div>
-
-        <div className="mt-24">
-          <Reveal>
-            <div className="flex items-center gap-3">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04]">
-                <FiBriefcase className="h-4 w-4 text-brand-300" />
-              </span>
-              <h3 className="font-display text-xl font-bold tracking-tight text-white">How I work</h3>
-            </div>
-          </Reveal>
-
-          <RevealStagger className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" stagger={0.1}>
-            {devProcess.map((phase) => (
-              <motion.div key={phase.step} variants={staggerItem}>
-                <TiltCard className="h-full rounded-2xl" intensity={7}>
-                  <div className="glass-card h-full p-5">
-                    <span className="font-mono text-[11px] tracking-[0.2em] text-brand-400/70">{phase.step}</span>
-                    <h4 className="mt-3 text-base font-semibold text-white">{phase.title}</h4>
-                    <p className="mt-2 text-[13px] leading-relaxed text-slate-400">{phase.text}</p>
-                  </div>
-                </TiltCard>
-              </motion.div>
-            ))}
-          </RevealStagger>
         </div>
       </div>
     </section>

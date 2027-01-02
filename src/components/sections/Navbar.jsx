@@ -40,7 +40,7 @@ export default function Navbar() {
         <nav
           className={`mx-auto flex items-center justify-between gap-4 border transition-all duration-500 ease-out ${
             scrolled
-              ? 'mt-3 h-14 max-w-5xl rounded-full border-white/10 bg-ink-950/80 px-3 shadow-[0_8px_30px_-12px_rgba(0,0,0,0.25)] backdrop-blur-xl sm:px-4'
+              ? 'mt-3 h-14 max-w-5xl xl:max-w-6xl rounded-full border-white/10 bg-ink-950/80 px-3 shadow-[0_8px_30px_-12px_rgba(0,0,0,0.25)] backdrop-blur-xl sm:px-4'
               : 'mt-0 h-16 max-w-6xl rounded-none border-transparent bg-transparent px-2 sm:h-[72px] sm:px-8'
           }`}
         >
@@ -50,10 +50,10 @@ export default function Navbar() {
             className="group flex items-center gap-3"
             aria-label="Go to top"
           >
-            <span className="relative flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] font-display text-[13px] font-bold text-gradient transition-transform duration-300 group-hover:scale-105">
+            <span className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] font-display text-[13px] font-bold text-gradient transition-transform duration-300 group-hover:scale-105">
               AB
             </span>
-            <span className="hidden sm:flex">
+            <span className="hidden whitespace-nowrap sm:flex lg:hidden xl:flex">
               <span className="text-[13px] font-semibold tracking-tight text-white">{profile.name}</span>
             </span>
           </button>

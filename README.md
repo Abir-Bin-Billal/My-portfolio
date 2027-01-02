@@ -2,7 +2,7 @@
 
 ### Mobile App Developer · Flutter, Dart & Native iOS (Swift/SwiftUI)
 
-I create beautiful, functional, and user-centered digital experiences. With 3+ years of experience in mobile app development, I bring ideas to life through clean code and thoughtful design.
+I create beautiful, functional, and user-centered digital experiences. With 3.5+ years of experience in mobile app development, I bring ideas to life through clean code and thoughtful design.
 
 📍 Based in Dhaka, Bangladesh  
 🟢 Available for hire
@@ -17,6 +17,8 @@ I create beautiful, functional, and user-centered digital experiences. With 3+ y
 A passionate and self-driven mobile app developer with a strong focus on building clean, responsive, and user-friendly applications. I work with **Flutter** and **Dart** for cross-platform apps and with **Swift** and **SwiftUI** for native iOS development. I started my journey into development out of curiosity, and over time it grew into a full-blown passion.
 
 From designing sleek UI/UX experiences to integrating complex APIs, I enjoy every step of the process. I've worked on e-commerce apps, chat applications, live streaming features, and personal finance apps, always striving for clean architecture, performance, scalability, and a great user experience. I also keep learning modern mobile development technologies, including agentic AI tooling and MCPs.
+
+I'm now moving toward security: I've built an on-device anti-cheat system for a mobile gaming app, and I'm expanding into IT support and infrastructure, with hands-on Linux server administration and networking fundamentals.
 
 - 🗣️ **Programming languages:** Dart, Swift, Python, JavaScript, SQL
 - 🌍 **Spoken languages:** English (business level), Bengali (native)
@@ -48,6 +50,7 @@ From designing sleek UI/UX experiences to integrating complex APIs, I enjoy ever
 
 | Category | Skills |
 | --- | --- |
+| Systems & Networking | Linux (Ubuntu), Bash, SSH, systemd, TCP/IP, OSI model, Subnetting, DNS, DHCP, SSL/TLS |
 | Programming Languages | Dart, Swift, Python, JavaScript, SQL |
 | Mobile Development | Flutter, iOS Development, SwiftUI, UIKit, Cross-Platform Development |
 | State Management | Bloc, Provider, GetX, Riverpod |
@@ -78,16 +81,6 @@ A Flutter wellness ritual tracker wrapped in a liquid-glass design language and 
 A cross-platform blood donation app enabling real-time requests, donor registration, emergency alerts, and admin management.
 
 **Tech:** Flutter · Firebase Auth · Riverpod · Node.js
-
----
-
-## 🧰 Services
-
-- **Flutter App Development:** Modern, responsive, high-performance mobile apps with Flutter and Dart, from concept to deployment on Android, iOS, and Web.
-- **Native iOS Development:** Platform-specific iOS apps and features built with Swift and SwiftUI.
-- **UI/UX Implementation:** Sleek, user-friendly interfaces with smooth animations, Rive integrations, and pixel-perfect responsive layouts.
-- **API Integration & State Management:** REST API handling, Bloc, GetX, Riverpod, and real-time WebSocket integrations for scalability and clean architecture.
-- **App Architecture & Performance:** Maintainable, modular app structures focused on performance, reusability, and smooth data flow for production-grade apps.
 
 ---
 

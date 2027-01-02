@@ -31,7 +31,7 @@ const pillars = [
 ]
 
 const counters = [
-  { value: 3, suffix: '+', label: 'Years building apps' },
+  { value: 3.5, suffix: '+', label: 'Years building apps' },
   { value: 5, suffix: '+', label: 'Projects delivered' },
   { value: 6, suffix: '', label: 'State management libs' },
   { value: 100, suffix: '%', label: 'Remote collaboration' },
@@ -45,6 +45,8 @@ const KEYWORDS = [
   'scalability',
   'agentic AI tooling',
   'MCPs',
+  'Linux server administration',
+  'networking fundamentals',
 ]
 
 function highlightKeywords(text) {
@@ -143,7 +145,7 @@ function Counter({ value, suffix, label, start, delay }) {
   return (
     <div className="text-center sm:text-left">
       <p className="font-display text-4xl font-extrabold tracking-tight text-gradient sm:text-5xl">
-        {Math.round(animated)}
+        {animated.toFixed(Number.isInteger(value) ? 0 : 1)}
         {suffix}
       </p>
       <p className="mt-2 text-[11px] uppercase tracking-[0.14em] text-slate-500">{label}</p>

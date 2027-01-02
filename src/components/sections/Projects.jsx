@@ -19,7 +19,7 @@ export default function Projects() {
       <div className="container-x">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading
-            index="05"
+            index="06"
             eyebrow="Selected work"
             title="Projects I'm proud to"
             highlight="have built"

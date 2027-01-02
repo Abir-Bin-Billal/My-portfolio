@@ -16,6 +16,8 @@ import {
   SiAndroidstudio,
   SiClaude,
   SiRive,
+  SiLinux,
+  SiGnubash,
 } from 'react-icons/si'
 import {
   FiActivity,
@@ -45,6 +47,10 @@ import {
   FiLayers,
   FiLink,
   FiLinkedin,
+  FiKey,
+  FiLock,
+  FiServer,
+  FiShare2,
   FiMail,
   FiMapPin,
   FiMenu,
@@ -81,6 +87,8 @@ const brandIcons = {
   android: SiAndroidstudio,
   claude: SiClaude,
   rive: SiRive,
+  linux: SiLinux,
+  bash: SiGnubash,
   whatsapp: FaWhatsapp,
   chart: FaChartLine,
   chat: FaComments,
@@ -122,6 +130,10 @@ const lineIcons = {
   sql: FiDatabase,
   layout: FiGrid,
   sparkles: FiStar,
+  server: FiServer,
+  lock: FiLock,
+  key: FiKey,
+  network: FiShare2,
 }
 
 const resolved = { ...lineIcons, ...brandIcons }

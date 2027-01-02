@@ -17,7 +17,7 @@ export default function Skills() {
           eyebrow="Skills & stack"
           title="The toolkit behind every"
           highlight="shipped app"
-          description="From Dart and Swift to Bloc, Riverpod, Firebase and Docker — the tools I reach for when turning an idea into a production-grade application."
+          description="From Dart and Swift to Firebase, Docker and Linux — the tools I use to build production-grade apps, and to understand the systems they run on."
         />
 
         <div className="mt-14 grid gap-8 lg:grid-cols-[320px_1fr] lg:gap-12">
