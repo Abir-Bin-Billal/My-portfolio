@@ -8,7 +8,7 @@ export const profile = {
   availability: 'Available for hire',
   experienceYears: '3.5+',
   projectsBuilt: '5+',
-  portfolio: 'http://abir.pro.bd',
+  portfolio: 'https://abirbinbillal.com',
   resume: '/Abir_Bin_Billal_resume.pdf',
   resumeFileName: 'Abir_Bin_Billal_resume.pdf',
   tagline:
@@ -267,10 +267,10 @@ export const experience = [
     role: 'Mobile App Developer',
     type: 'GamesClub App',
     company: 'Sweez',
-    period: 'Oct 2026 — Present',
-    current: true,
+    period: 'Oct 2026 — Dec 2026',
+    current: false,
     summary:
-      'Working on GamesClub, a mobile gaming platform with sponsored tournaments and a coin marketplace for buying and selling coins. I built Fair-Play Guard, the on-device anti-cheat system that catches cheaters and gets them banned before they enter paid matches.',
+      'Worked on GamesClub, a mobile gaming platform with sponsored tournaments and a coin marketplace for buying and selling coins. I built Fair-Play Guard, the on-device anti-cheat system that catches cheaters and gets them banned before they enter paid matches.',
     highlights: [
       'Designed and built Fair-Play Guard in Flutter and Kotlin: it scans for proxy/VPN tunnels, cheat apps, root, emulators, hooking frameworks, memory editors and app tampering before a player joins a match.',
       'Created a configurable weighted scoring engine with capped signal groups, risk levels and a trusted-VPN allowlist, so honest players are not penalised. The report goes to the backend with each join request to flag or ban cheaters.',

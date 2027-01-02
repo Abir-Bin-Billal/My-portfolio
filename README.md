@@ -7,8 +7,8 @@ I create beautiful, functional, and user-centered digital experiences. With 3.5+
 📍 Based in Dhaka, Bangladesh  
 🟢 Available for hire
 
-🌐 **Portfolio:** [abir.pro.bd](http://abir.pro.bd)  
-📄 **Resume:** [Download CV](http://abir.pro.bd/Abir-bin-billal_resume.pdf)
+🌐 **Portfolio:** [abirbinbillal.com](https://abirbinbillal.com)  
+📄 **Resume:** [Download CV](https://abirbinbillal.com/Abir_Bin_Billal_resume.pdf)
 
 ---
 
@@ -94,12 +94,12 @@ I'm always open to discussing exciting projects and new opportunities. Let's col
 
 ### Links
 
-- 🌐 [Portfolio](http://abir.pro.bd)
+- 🌐 [Portfolio](https://abirbinbillal.com)
 - 💻 [GitHub](https://github.com/Abir-Bin-Billal)
 - 💼 [LinkedIn](https://www.linkedin.com/in/abir-bin-billal-74b33a237/)
 - 📸 [Instagram](https://www.instagram.com/litti_spy/)
 - 💬 [WhatsApp](https://wa.me/qr/6446BKGA2JWJB1)
-- 📄 [Resume (PDF)](http://abir.pro.bd/Abir-bin-billal_resume.pdf)
+- 📄 [Resume (PDF)](https://abirbinbillal.com/Abir_Bin_Billal_resume.pdf)
 
 ---
 
